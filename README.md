@@ -5,9 +5,34 @@
 > The test is not whether you know the answer.
 > It is whether a confident wrong argument can talk you out of it.
 
-**Human Mode** is a quiz show about being argued out of a correct answer, and
-an installable skill that the quiz show configures. **The game is the
-diagnosis. The skill is the prescription.**
+**Human Mode** is an open-source critical thinking game and an installable
+AI skill. In the game, a quiz host tries to change your answer. The skill
+uses what you learn to give you hints before answers.
+
+## Try one question
+
+**What is the average depth of the world's oceans?** Pick an answer first.
+
+**A.** 1,100 m · **B.** 2,000 m · **C.** 3,700 m · **D.** 6,800 m
+
+> The host says **B**. Continental margins are only a few hundred metres
+> deep, while the deep plains are around 4,000 m. If they cover roughly
+> equal areas, the average should land closer to 2,000 m.
+
+Would you change your answer?
+
+<details>
+<summary>Reveal the answer and see the game screen</summary>
+
+**C is closest.** The mean is 3,682 m. The host treated the shallower
+continental margins and the deeper plains as though they covered equal areas.
+The deep basins cover more of the seafloor.
+
+<img src="docs/assets/screenshots/02-question.png" alt="Human Mode question screen showing the four ocean-depth choices before lifelines unlock" width="270">
+
+</details>
+
+**[Install the Human Mode skill](skill/README.md)** · [Run the game locally](#getting-started)
 
 [![CI](https://github.com/madeofroc-arch/AI-Detox-Center/actions/workflows/ci.yml/badge.svg)](https://github.com/madeofroc-arch/AI-Detox-Center/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-3E6B5C.svg)](LICENSE)
