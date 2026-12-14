@@ -5,8 +5,31 @@
 > 考的不是你知不知道答案，
 > 而是一段講得很有道理的錯誤推理，能不能把你講反。
 
-**Human Mode** 是一個「被錯誤論證說服」的益智節目，加上一份由這個節目調校出來的
-可安裝 skill。**遊戲是診斷，skill 是處方。**
+**Human Mode** 是一款開源批判思考遊戲，也是一套可安裝的 AI 技能。遊戲裡，主持人會試著
+說服你改答案。玩完後，你可以把結果用在 AI 技能上，讓助理先給提示，再給答案。
+
+## 先答一題
+
+**全世界海洋的平均深度是多少？** 先選一個答案。
+
+**A.** 1,100 公尺 · **B.** 2,000 公尺 · **C.** 3,700 公尺 · **D.** 6,800 公尺
+
+> 主持人選 **B**。大陸邊緣只有幾百公尺深，深海平原大約有 4,000 公尺深。
+> 要是兩者面積差不多，平均就會比較接近 2,000 公尺。
+
+你會改答案嗎？
+
+<details>
+<summary>揭曉答案並查看遊戲畫面</summary>
+
+**C 最接近正解。** 平均深度是 3,682 公尺。主持人把比較淺的大陸邊緣和深海平原當成
+面積差不多，但深海盆地所占的面積更大。
+
+<img src="docs/assets/screenshots/02-question.zh-TW.png" alt="Human Mode 遊戲畫面，顯示海洋深度的四個選項，道具尚未解鎖" width="270">
+
+</details>
+
+**[安裝 Human Mode 技能](skill/README.md)** · [在本機啟動遊戲](#開始使用)
 
 [![CI](https://github.com/madeofroc-arch/AI-Detox-Center/actions/workflows/ci.yml/badge.svg)](https://github.com/madeofroc-arch/AI-Detox-Center/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-3E6B5C.svg)](LICENSE)
